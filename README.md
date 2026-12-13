@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm mozumidesu 👋</h1>
+<h1 align="center">Hi, I'm Mozumi 👋</h1>
 
 ### 🔭 Currently
 
