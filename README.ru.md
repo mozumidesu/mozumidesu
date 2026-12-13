@@ -1,4 +1,4 @@
-<h1 align="center">Привет, я Mozumi 👋</h1>
+<h1 align="center">Привет, я Мозуми 👋</h1>
 
 ### 🔭 Сейчас
 
